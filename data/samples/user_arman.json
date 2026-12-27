@@ -1,0 +1,7 @@
+{ "_id": {"$oid": "69ceab1c9b1c4a0012a00002"},
+  "username": "arman.t", "email": "arman.t@example.com",
+  "passwordHash": "$2b$12$Vn4kPq8sLm2XcRtY7hBw0eJ5uGzAd3fKiNo1TxSrMvE6yCwQaHbU9",
+  "displayName": "Arman Tulegenov",
+  "avatarUrl": "https://cdn.example.com/a/arman.jpg",
+  "createdAt": {"$date": "2026-04-02T17:45:00Z"},
+  "followerCount": 12, "followingCount": 48, "postCount": 4 }

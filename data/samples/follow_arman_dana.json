@@ -1,0 +1,4 @@
+{ "_id": {"$oid": "6a0065e49b1c4a0012a00006"},
+  "followerId": {"$oid": "69ceab1c9b1c4a0012a00002"},
+  "followeeId": {"$oid": "69b518509b1c4a0012a00001"},
+  "createdAt": {"$date": "2026-05-10T11:03:00Z"} }

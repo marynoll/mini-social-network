@@ -1,0 +1,13 @@
+{ "_id": {"$oid": "6af97b989b1c4a0012a00003"},
+  "author": {"userId": {"$oid": "69b518509b1c4a0012a00001"}, "username": "dana.s",
+             "avatarUrl": "https://cdn.example.com/a/dana.jpg"},
+  "text": "Saturday morning in Astana.",
+  "media": [{"url": "https://cdn.example.com/p/astana.jpg",
+             "type": "image/jpeg", "width": 1080, "height": 810}],
+  "createdAt": {"$date": "2026-11-15T09:30:00Z"},
+  "likeCount": 14, "commentCount": 1,
+  "latestComments": [{"commentId": {"$oid": "6af980c09b1c4a0012a00004"},
+    "userId": {"$oid": "69ceab1c9b1c4a0012a00002"}, "username": "arman.t",
+	"avatarUrl": "https://cdn.example.com/a/arman.jpg",
+    "text": "My favorite city.",
+    "createdAt": {"$date": "2026-11-15T09:52:00Z"}}] }

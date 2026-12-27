@@ -1,0 +1,4 @@
+{ "_id": {"$oid": "6af97e2c9b1c4a0012a00005"},
+  "postId": {"$oid": "6af97b989b1c4a0012a00003"},
+  "userId": {"$oid": "69ceab1c9b1c4a0012a00002"},
+  "createdAt": {"$date": "2026-11-15T09:41:00Z"} }

@@ -1,0 +1,6 @@
+{ "_id": {"$oid": "6af980c09b1c4a0012a00004"},
+  "postId": {"$oid": "6af97b989b1c4a0012a00003"},
+  "author": {"userId": {"$oid": "69ceab1c9b1c4a0012a00002"}, "username": "arman.t",
+             "avatarUrl": "https://cdn.example.com/a/arman.jpg"},
+  "text": "My favorite city.",
+  "createdAt": {"$date": "2026-11-15T09:52:00Z"} }

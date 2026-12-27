@@ -1,0 +1,8 @@
+{ "_id": {"$oid": "69b518509b1c4a0012a00001"},
+  "username": "dana.s", "email": "dana.s@example.com",
+  "passwordHash": "$2b$12$Q9h7lNcXkG1mT3rVbE8sUeK2xYwZp4oJd6fHaR0iLgSnCtMqBvDy.",
+  "displayName": "Dana Serikova",
+  "bio": "Second-year student. Coding and photography.",
+  "avatarUrl": "https://cdn.example.com/a/dana.jpg",
+  "createdAt": {"$date": "2026-03-14T08:12:00Z"},
+  "followerCount": 128, "followingCount": 61, "postCount": 23 }
